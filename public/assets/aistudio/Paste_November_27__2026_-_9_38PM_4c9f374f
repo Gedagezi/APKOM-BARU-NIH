@@ -1,0 +1,1246 @@
+# MASTER PROMPT — SEGMA.AI INTERACTIVE WEBSITE
+
+## 1. ROLE & PROJECT OVERVIEW
+
+Act as a senior UI/UX Designer, Product Designer, Frontend Developer, and Full-Stack Web Developer.
+
+Your task is to design and build a complete, modern, interactive, responsive website for a digital campaign management platform named **SEGMA.AI**.
+
+SEGMA.AI is a digital campaign planning and management platform designed for:
+- Digital marketing agencies.
+- Social media agencies.
+- Brand owners.
+- Business owners.
+- Marketing teams.
+- Freelance digital marketers.
+- Content strategists.
+
+The platform helps users organize their campaign workflow in one place, starting from campaign planning, competitor research, campaign management, and campaign performance evaluation.
+
+The main product concept is a centralized campaign workspace with an AI Agent-inspired interface. However, this project must NOT implement any real AI functionality.
+
+**Important technical restrictions:**
+- Do not use Gemini API.
+- Do not use OpenAI API.
+- Do not use Anthropic API.
+- Do not integrate any Large Language Model (LLM).
+- Do not install or use AI SDKs.
+- Do not implement AI-powered chatbots or AI inference.
+- Do not make external AI requests.
+- Do not simulate actual AI intelligence or pretend that AI is processing information.
+
+Instead, implement the strategy-building workflow using predefined templates, structured forms, local data, and deterministic rule-based logic. The interface may retain the visual identity of an AI Agent workspace, but all generated content must come from predefined templates or locally configured rules.
+
+The final result should look like a professionally designed SaaS product, not a generic website template.
+
+---
+
+# 2. BRAND IDENTITY & DESIGN SYSTEM
+
+## Brand Name
+SEGMA.AI
+
+## Brand Positioning
+
+SEGMA.AI is a campaign intelligence and management workspace that helps businesses and agencies plan, organize, research, and evaluate their digital marketing campaigns more efficiently.
+
+## Logo
+
+Use the SEGMA.AI logo provided in the uploaded reference image.
+
+Logo implementation requirements:
+- Use the original uploaded logo asset.
+- Do not redesign or recreate the logo.
+- Preserve its original proportions.
+- Do not stretch, distort, or crop the logo.
+- Use an appropriate logo variation depending on the background.
+- Maintain sufficient contrast between the logo and its surrounding elements.
+- Use the logo in the navbar, login page, dashboard sidebar, and website footer.
+
+## Main Color Palette
+
+Use these four colors as the primary brand colors:
+
+| Color | Hex Code | Usage |
+|---|---|---|
+| White | #FFFFFF | Main background, cards, content areas |
+| Cream | #FDF7E6 | Secondary backgrounds, subtle section variations |
+| Lime Green | #E9F960 | Primary CTA, highlighted elements, active states |
+| Dark Navy Blue | #141544 | Typography, navigation, buttons, important UI elements |
+
+### Color Distribution
+
+Prioritize white, lime green, and dark navy blue.
+
+Suggested distribution:
+- White: 55–65%.
+- Dark navy blue: 20–25%.
+- Lime green: 10–15%.
+- Cream: 5–10%.
+
+These proportions are visual guidelines, not rigid requirements.
+
+Avoid adding unnecessary accent colors. Charts, graphs, badges, and illustrations should remain consistent with the SEGMA.AI color identity.
+
+## Visual Direction
+
+Create a design inspired by the uploaded website references.
+
+The overall aesthetic should combine:
+
+- Minimalist SaaS website.
+- Modern iOS-inspired UI.
+- Clean editorial layouts.
+- Soft glassmorphism.
+- Premium dashboard design.
+- Subtle futuristic elements.
+- Spacious layouts and strong typography.
+
+The website should feel elegant, professional, approachable, and technologically advanced.
+
+Avoid:
+- Excessive gradients.
+- Overly colorful UI.
+- Complicated visual decorations.
+- Excessive borders.
+- Dense layouts.
+- Generic AI website aesthetics.
+- Oversized decorative illustrations that interfere with usability.
+
+## Typography
+
+Use a modern sans-serif typeface such as:
+- Inter.
+- Geist.
+- Manrope.
+
+Typography requirements:
+- Large and expressive headings.
+- Clear hierarchy between headings and body text.
+- Comfortable line spacing.
+- Readable text on mobile.
+- Medium or semibold weight for important headings.
+- Avoid overly decorative typography.
+
+## UI Components
+
+Apply consistent components throughout the website:
+
+- Rounded cards with 16–24px corner radius.
+- Soft shadows.
+- Thin and subtle borders.
+- Spacious padding.
+- Floating elements.
+- Clean icons.
+- Smooth transitions.
+- Clear visual hierarchy.
+- Consistent button sizes.
+- Subtle glass effects where appropriate.
+
+Use Lucide icons for interface elements.
+
+---
+
+# 3. WEBSITE STRUCTURE
+
+Build two main experiences:
+
+**A. Public Landing Page**
+
+A marketing website that introduces SEGMA.AI, explains its features, and encourages users to access the platform.
+
+**B. Application Dashboard**
+
+An authenticated-style workspace where users can manage their campaigns and access the platform's main features.
+
+For the initial prototype, authentication can use a local demo flow without a real authentication backend.
+
+Create the following main pages:
+
+1. Landing Page.
+2. Login Page.
+3. Register Page.
+4. Dashboard.
+5. Campaign Strategy Workspace.
+6. Campaign Management.
+7. Competitor Research.
+8. Campaign Evaluation.
+9. Settings and Profile.
+
+Each page must have a consistent visual identity and functional navigation.
+
+---
+
+# 4. LANDING PAGE DESIGN
+
+Create an engaging and modern landing page that introduces SEGMA.AI.
+
+The landing page should be visually impressive but remain minimalist.
+
+## Section 1 — Navigation Bar
+
+Create a clean navigation bar containing:
+
+- SEGMA.AI logo.
+- Beranda.
+- Fitur.
+- Cara Kerja.
+- Tentang Kami.
+- Login.
+- Get Started button.
+
+Interaction:
+- Sticky navbar when scrolling.
+- Smooth scrolling to each section.
+- Subtle background change when scrolling.
+- Hover effects on navigation links.
+- Buttons should have a subtle zoom, color transition, or glow effect.
+- On mobile, collapse navigation into a hamburger menu.
+
+## Section 2 — Hero Section
+
+Create a premium hero section with a bold headline:
+
+**"Plan Smarter. Manage Better. Grow Your Campaign."**
+
+Indonesian supporting headline:
+
+"Kelola seluruh perjalanan campaign digitalmu dalam satu workspace yang lebih terstruktur, strategis, dan terukur."
+
+Add two CTA buttons:
+- Mulai Sekarang.
+- Pelajari Fitur.
+
+Visual direction:
+- White or very light background.
+- Large dark navy typography.
+- Highlight selected words using lime green.
+- Include an attractive floating dashboard preview.
+- Use small floating analytics cards around the main dashboard preview.
+- Add subtle background shapes inspired by the SEGMA.AI logo.
+
+Dashboard preview can contain:
+- Active campaigns.
+- Campaign performance.
+- Content calendar.
+- Competitor insights.
+- Campaign strategy cards.
+
+The hero visual should create depth without becoming cluttered.
+
+## Section 3 — Trusted Workflow / Value Proposition
+
+Introduce SEGMA.AI with the headline:
+
+"Semua Kebutuhan Campaign, dalam Satu Workspace."
+
+Explain that SEGMA.AI helps users simplify campaign workflows.
+
+Use three or four horizontal benefit cards:
+
+1. Plan Campaigns.
+2. Manage Campaigns.
+3. Research Competitors.
+4. Evaluate Performance.
+
+Each card should have an icon, short explanation, and subtle hover animation.
+
+## Section 4 — Main Features
+
+Create a visually engaging feature showcase.
+
+### Feature A: Campaign Strategy Workspace
+
+Headline:
+"Strategi Campaign Dimulai dari Perencanaan yang Tepat."
+
+Description:
+"Susun campaign brief, tentukan target audiens, pilih channel komunikasi, dan rancang strategi konten melalui satu alur kerja terstruktur."
+
+Show a preview of the strategy workspace.
+
+### Feature B: Campaign Management
+
+Headline:
+"Pantau Semua Campaign Tanpa Kehilangan Arah."
+
+Description:
+"Kelola aktivitas, deadline, progres pekerjaan, dan status campaign melalui dashboard yang terorganisasi."
+
+Show a campaign management preview.
+
+### Feature C: Competitor Research
+
+Headline:
+"Kenali Kompetitor Sebelum Menentukan Strategi."
+
+Description:
+"Dokumentasikan informasi kompetitor, bandingkan pendekatan komunikasi, dan temukan peluang diferensiasi brand."
+
+Show a competitor comparison preview.
+
+### Feature D: Campaign Evaluation
+
+Headline:
+"Ukur Performa, Temukan Peluang Berikutnya."
+
+Description:
+"Evaluasi hasil campaign berdasarkan metrik yang relevan untuk memahami efektivitas strategi yang dijalankan."
+
+Show an analytics dashboard preview.
+
+Alternate the layout between text and visual previews to create a dynamic landing page.
+
+## Section 5 — How It Works
+
+Create a four-step explanation:
+
+1. Buat Project.
+2. Rancang Strategi.
+3. Jalankan Campaign.
+4. Evaluasi Hasil.
+
+Use a horizontal timeline on desktop and a vertical timeline on mobile.
+
+## Section 6 — Call to Action
+
+Headline:
+
+"Campaign yang Lebih Terarah Dimulai dari Sini."
+
+Supporting text:
+
+"Satukan proses perencanaan, riset, manajemen, dan evaluasi campaign dalam satu workspace."
+
+CTA:
+"Mulai Gunakan SEGMA.AI"
+
+Use a dark navy background or a white background with a large lime green CTA element.
+
+## Section 7 — Footer
+
+Include:
+- SEGMA.AI logo.
+- Brief product description.
+- Navigation links.
+- Feature links.
+- Contact information placeholder.
+- Copyright information.
+
+Keep the footer minimalist.
+
+---
+
+# 5. APPLICATION DASHBOARD
+
+The application dashboard is the core experience of SEGMA.AI.
+
+It should look like a premium SaaS productivity platform.
+
+## Main Layout
+
+### Desktop Layout
+
+Use a sidebar navigation and a main content area.
+
+Sidebar:
+- SEGMA.AI logo.
+- Dashboard.
+- Campaign Strategy.
+- Campaign Management.
+- Competitor Research.
+- Campaign Evaluation.
+- Settings.
+- User profile at the bottom.
+
+Main content:
+- Top navigation bar.
+- Page title.
+- Breadcrumbs when necessary.
+- Main page content.
+- Contextual action buttons.
+
+The sidebar should be approximately 240–260px wide.
+
+Allow the sidebar to collapse into icon-only mode.
+
+### Mobile Layout
+
+Build a mobile-first experience.
+
+Use:
+- Compact top navigation.
+- Hamburger menu or mobile navigation drawer.
+- Bottom navigation for major destinations where appropriate.
+- Full-width cards.
+- Stacked layouts.
+- Touch-friendly buttons.
+- Readable form fields.
+- Mobile-friendly tables converted into cards or horizontally scrollable views.
+
+Avoid forcing desktop layouts into narrow mobile screens.
+
+---
+
+# 6. DASHBOARD HOME
+
+Create a personalized dashboard with the headline:
+
+"Selamat Datang Kembali!"
+
+Supporting text:
+"Berikut ringkasan aktivitas campaign kamu hari ini."
+
+## Dashboard Components
+
+### A. Overview Statistics
+
+Show four summary cards:
+
+1. Total Campaign.
+2. Active Campaign.
+3. Completed Campaign.
+4. Total Project.
+
+Each card should include:
+- Metric value.
+- Label.
+- Small supporting information.
+- Relevant icon.
+- Subtle hover animation.
+
+Use realistic sample data.
+
+### B. Active Campaign Overview
+
+Display a list of ongoing campaigns.
+
+Each campaign card should contain:
+- Campaign name.
+- Brand name.
+- Campaign objective.
+- Campaign status.
+- Progress bar.
+- Start date.
+- End date.
+- Responsible team member.
+
+### C. Campaign Performance
+
+Display a simple chart containing:
+- Campaign reach.
+- Engagement.
+- Clicks.
+- Conversions.
+
+Use a clean chart design that matches the color palette.
+
+### D. Recent Activities
+
+Show a chronological activity feed:
+
+- Campaign created.
+- Campaign strategy updated.
+- Competitor research added.
+- Evaluation completed.
+
+### E. Quick Actions
+
+Add shortcut buttons:
+
+- Buat Strategi Baru.
+- Tambah Campaign.
+- Riset Kompetitor.
+- Evaluasi Campaign.
+
+Every shortcut must navigate to its respective feature.
+
+---
+
+# 7. CAMPAIGN STRATEGY WORKSPACE
+
+This is the primary product feature of SEGMA.AI.
+
+Create a dedicated workspace called:
+
+**Campaign Strategy Studio**
+
+The interface should convey the experience of working with a structured digital campaign planning assistant.
+
+Important: Do not implement an actual AI agent. The strategy-building process must operate using structured input forms, predefined templates, and deterministic local rules.
+
+Do not create a chatbot that claims to understand or generate new information using AI.
+
+## A. Strategy Workspace Layout
+
+Desktop:
+- Main strategy workspace.
+- Step indicator.
+- Input form.
+- Contextual information panel.
+- Preview or saved strategies panel.
+
+Mobile:
+- Single-column layout.
+- Step-by-step form.
+- Large input controls.
+- Sticky bottom navigation for Next and Previous actions.
+
+## B. Campaign Creation Workflow
+
+Create a multi-step wizard.
+
+### STEP 1 — Campaign Information
+
+Input fields:
+- Campaign Name.
+- Brand Name.
+- Industry.
+- Product or Service.
+- Campaign Description.
+- Campaign Objective.
+- Campaign Duration.
+- Campaign Budget.
+
+Campaign objective options:
+- Brand Awareness.
+- Engagement.
+- Lead Generation.
+- Sales Conversion.
+- Product Launch.
+- Community Building.
+- Traffic Generation.
+
+### STEP 2 — Target Audience
+
+Input fields:
+- Target Age.
+- Gender (optional).
+- Geographic Location.
+- Target Audience Characteristics.
+- Audience Interests.
+- Audience Pain Points.
+- Audience Needs.
+- Audience Behavior.
+
+Allow users to add multiple audience characteristics.
+
+### STEP 3 — Campaign Direction
+
+Input fields:
+- Main Campaign Message.
+- Campaign Tone of Voice.
+- Key Communication Points.
+- Desired Brand Perception.
+- Campaign Theme.
+- Competitor References.
+
+Tone options:
+- Professional.
+- Friendly.
+- Educational.
+- Entertaining.
+- Inspirational.
+- Persuasive.
+- Casual.
+
+### STEP 4 — Marketing Channels
+
+Allow users to select multiple platforms:
+
+- Instagram.
+- TikTok.
+- YouTube.
+- Facebook.
+- X.
+- LinkedIn.
+- Website.
+- Email Marketing.
+- Offline Activation.
+
+Let users prioritize their selected channels.
+
+### STEP 5 — Strategy Template Selection
+
+Provide predefined campaign strategy templates based on campaign objectives.
+
+Examples:
+- Brand Awareness Campaign Template.
+- Product Launch Campaign Template.
+- Engagement Campaign Template.
+- Lead Generation Campaign Template.
+- Sales Conversion Campaign Template.
+
+Users should be able to preview and choose a template.
+
+### STEP 6 — Strategy Preview
+
+Display a structured campaign strategy containing:
+
+1. Campaign Overview.
+2. Campaign Objectives.
+3. Target Audience Persona.
+4. Main Communication Message.
+5. Campaign Positioning.
+6. Content Pillars.
+7. Marketing Channel Strategy.
+8. Content Format Recommendations.
+9. Campaign Timeline.
+10. Suggested KPIs.
+11. Budget Allocation.
+12. Campaign Checklist.
+
+The displayed output must be derived from predefined templates and local rules based on user selections.
+
+Do not imply that the content was generated by an actual AI model.
+
+## C. Strategy Actions
+
+Provide the following functional buttons:
+
+- Edit Strategy.
+- Save Strategy.
+- Duplicate Strategy.
+- Download as PDF.
+- Copy Strategy.
+- Create Campaign from Strategy.
+
+All buttons must perform their stated actions.
+
+The generated strategy must be editable before saving.
+
+---
+
+# 8. CAMPAIGN MANAGEMENT
+
+Create a campaign management workspace to organize all marketing campaigns.
+
+## A. Campaign Overview
+
+Display all campaigns in a card or table layout.
+
+Information:
+- Campaign Name.
+- Brand.
+- Campaign Objective.
+- Start Date.
+- End Date.
+- Budget.
+- Status.
+- Progress.
+- Assigned Team.
+
+## B. Campaign Status
+
+Use these statuses:
+
+- Draft.
+- Planned.
+- In Progress.
+- Under Review.
+- Completed.
+- Archived.
+
+Use consistent badge styling.
+
+## C. Campaign Filters
+
+Allow users to filter campaigns by:
+- Status.
+- Campaign Objective.
+- Brand.
+- Date.
+- Team Member.
+
+Include search functionality.
+
+## D. Campaign Views
+
+Provide three view options:
+
+1. Grid View.
+2. List View.
+3. Kanban Board.
+
+Kanban columns:
+- To Do.
+- In Progress.
+- Review.
+- Completed.
+
+Allow users to move campaign tasks between columns.
+
+## E. Campaign Details
+
+When users open a campaign, display:
+
+- Campaign overview.
+- Strategy document.
+- Timeline.
+- Tasks.
+- Budget.
+- Team assignments.
+- Campaign notes.
+- Performance summary.
+
+## F. Campaign Actions
+
+Implement:
+- Create Campaign.
+- Edit Campaign.
+- Delete Campaign with confirmation.
+- Duplicate Campaign.
+- Update Status.
+- Add Task.
+- Assign Team Members.
+- Update Progress.
+
+All changes should be reflected immediately in the interface.
+
+---
+
+# 9. COMPETITOR RESEARCH
+
+Create a dedicated competitor research module.
+
+Page headline:
+
+"Competitor Research"
+
+Supporting text:
+
+"Pelajari pendekatan kompetitor dan temukan peluang untuk membangun strategi brand yang lebih kompetitif."
+
+The purpose of this feature is to help users organize and compare competitor information.
+
+## A. Competitor Input
+
+Allow users to add competitor information manually.
+
+Fields:
+- Competitor Brand Name.
+- Website URL.
+- Instagram Account.
+- TikTok Account.
+- YouTube Account.
+- Industry.
+- Brand Description.
+- Main Products or Services.
+- Target Audience.
+
+Do not implement automated scraping or claim to retrieve real-time social media data.
+
+## B. Competitor Profile
+
+Each competitor should have a profile card containing:
+
+- Brand logo placeholder.
+- Brand name.
+- Industry.
+- Website.
+- Social media links.
+- Brand description.
+- Main products.
+- Target audience.
+
+## C. Competitor Analysis
+
+Create structured analysis sections:
+
+1. Brand Positioning.
+2. Communication Style.
+3. Content Pillars.
+4. Social Media Platforms.
+5. Content Formats.
+6. Marketing Activities.
+7. Strengths.
+8. Weaknesses.
+9. Opportunities.
+10. Threats.
+
+Allow users to fill in and edit this information manually.
+
+## D. Competitor Comparison
+
+Create a side-by-side comparison table.
+
+Compare:
+- Brand positioning.
+- Target audience.
+- Communication tone.
+- Content strategy.
+- Social platforms.
+- Product differentiation.
+- Strengths.
+- Weaknesses.
+
+## E. SWOT Analysis
+
+Include editable SWOT cards:
+
+- Strengths.
+- Weaknesses.
+- Opportunities.
+- Threats.
+
+Allow users to add and remove SWOT points.
+
+## F. Competitor Actions
+
+- Add Competitor.
+- Edit Competitor.
+- Delete Competitor.
+- Compare Competitors.
+- Save Research.
+- Export Research.
+
+If displaying example competitor information, clearly mark it as sample/demo data. Never present fabricated data as actual findings.
+
+---
+
+# 10. CAMPAIGN EVALUATION
+
+Create a performance evaluation module.
+
+Page headline:
+
+"Campaign Performance Evaluation"
+
+Supporting text:
+
+"Evaluasi hasil campaign menggunakan data yang terukur untuk memahami efektivitas strategi dan menentukan langkah selanjutnya."
+
+## A. Select Campaign
+
+Allow users to select a previously created campaign.
+
+Show:
+- Campaign Name.
+- Campaign Objective.
+- Campaign Period.
+- Campaign Budget.
+- Marketing Channels.
+
+## B. Performance Input
+
+Allow users to enter campaign results manually.
+
+Metrics:
+
+- Impressions.
+- Reach.
+- Likes.
+- Comments.
+- Shares.
+- Saves.
+- Clicks.
+- Leads.
+- Conversions.
+- Revenue.
+- Advertising Spend.
+
+## C. Performance Calculation
+
+Automatically calculate relevant metrics using deterministic formulas.
+
+Use the following formulas:
+
+Engagement Rate:
+(Total Interactions / Reach) × 100%
+
+CTR:
+(Clicks / Impressions) × 100%
+
+CPC:
+Advertising Spend / Clicks
+
+CPM:
+(Advertising Spend / Impressions) × 1000
+
+Conversion Rate:
+(Conversions / Clicks) × 100%
+
+ROAS:
+Revenue / Advertising Spend
+
+ROI:
+((Revenue - Advertising Spend) / Advertising Spend) × 100%
+
+Handle zero denominators safely and explain unavailable calculations.
+
+## D. Analytics Dashboard
+
+Display:
+
+- Performance summary cards.
+- Engagement chart.
+- Reach chart.
+- Conversion chart.
+- Budget utilization.
+- Campaign performance timeline.
+
+Provide date filters when relevant.
+
+## E. Evaluation Summary
+
+Display a structured evaluation based on entered metrics and transparent rule-based comparisons.
+
+Evaluation sections:
+
+1. Campaign Objective Achievement.
+2. Engagement Performance.
+3. Reach Performance.
+4. Conversion Performance.
+5. Budget Efficiency.
+6. Key Findings.
+7. Improvement Opportunities.
+8. Recommendations for Future Campaigns.
+
+Any performance assessment or recommendation must be calculated using documented local rules, not AI inference.
+
+## F. Evaluation Actions
+
+- Save Evaluation.
+- Edit Metrics.
+- Export Evaluation.
+- Download PDF.
+- Compare Campaign Performance.
+
+---
+
+# 11. SETTINGS & USER PROFILE
+
+Create a settings page containing:
+
+### Profile
+- Profile Picture.
+- Full Name.
+- Email.
+- Job Title.
+- Company or Agency Name.
+
+### Workspace
+- Workspace Name.
+- Workspace Type.
+- Workspace Preferences.
+
+### Preferences
+- Language.
+- Notification Preferences.
+- Theme Preferences.
+
+### General
+- Account Information.
+- About SEGMA.AI.
+- Logout.
+
+For the prototype, store changes locally.
+
+Do not claim that account data is securely synchronized between devices unless a real backend has been implemented.
+
+---
+
+# 12. INTERACTION & ANIMATION DESIGN
+
+Make the entire website feel responsive and interactive.
+
+## Hover Effects
+
+Apply subtle hover effects to:
+
+- Navigation links.
+- Primary buttons.
+- Secondary buttons.
+- Feature cards.
+- Dashboard cards.
+- Campaign cards.
+- Icon buttons.
+- Sidebar items.
+
+Possible effects:
+- Slight zoom.
+- Background color transition.
+- Subtle glow.
+- Small elevation.
+- Icon movement.
+- Border color transition.
+
+Avoid excessive animation.
+
+## Scrolling Effects
+
+Implement:
+- Smooth scrolling.
+- Sticky navigation.
+- Subtle parallax effects on selected landing-page decorative elements.
+- Scroll-triggered reveal animations.
+- Gentle floating motion on selected dashboard preview elements.
+
+Parallax effects should be subtle and must not interfere with readability or performance.
+
+For mobile devices, reduce or disable heavy parallax effects.
+
+Respect the user's `prefers-reduced-motion` setting.
+
+## Microinteractions
+
+Include:
+- Button press feedback.
+- Loading states for local calculations.
+- Toast notifications.
+- Form validation feedback.
+- Confirmation dialogs.
+- Dropdown animations.
+- Tab transitions.
+- Progress indicators.
+- Empty states.
+- Success states.
+
+Use meaningful feedback for every important user action.
+
+---
+
+# 13. RESPONSIVE DESIGN REQUIREMENTS
+
+Mobile usability is a top priority.
+
+Build the website using a mobile-first approach.
+
+Support:
+- Small mobile screens.
+- Large mobile screens.
+- Tablets.
+- Laptops.
+- Desktop monitors.
+
+Suggested breakpoints:
+- Mobile: below 640px.
+- Tablet: 640px–1023px.
+- Desktop: 1024px and above.
+
+Responsive requirements:
+
+### Mobile
+- Single-column content.
+- Collapsible navigation.
+- Full-width primary buttons where appropriate.
+- Readable typography.
+- Easy-to-use forms.
+- Large touch targets.
+- No horizontal overflow.
+- Charts must resize correctly.
+- Dashboard statistics can use a two-column grid.
+- Complex tables must become cards or scrollable tables.
+
+### Tablet
+- Adaptable two-column layouts.
+- Collapsible sidebar.
+- Balanced card sizes.
+- Responsive chart layouts.
+
+### Desktop
+- Expandable sidebar.
+- Multi-column dashboard.
+- Spacious layouts.
+- Full-width data visualizations.
+- Clear separation between navigation and content.
+
+The mobile design must feel intentionally designed, not like a compressed desktop website.
+
+---
+
+# 14. TECHNICAL IMPLEMENTATION
+
+Use a modern and maintainable frontend architecture.
+
+Recommended stack:
+
+- React.
+- TypeScript.
+- Vite or the framework's existing supported setup.
+- Tailwind CSS.
+- Framer Motion for animations.
+- Lucide React for icons.
+- Recharts for charts.
+
+Use the framework and package manager already established in the project when one exists.
+
+## Component Architecture
+
+Organize reusable components such as:
+
+- Navbar.
+- Sidebar.
+- MobileNavigation.
+- Button.
+- Card.
+- Modal.
+- FormInput.
+- Dropdown.
+- StatusBadge.
+- StatCard.
+- DataTable.
+- ChartCard.
+- ToastNotification.
+- EmptyState.
+- ConfirmDialog.
+
+Organize the application into logical feature modules.
+
+Suggested folder structure:
+
+src/
+  components/
+    common/
+    layout/
+    dashboard/
+    campaigns/
+    strategy/
+    competitors/
+    evaluation/
+
+  pages/
+    landing/
+    dashboard/
+    strategy/
+    campaigns/
+    competitors/
+    evaluation/
+    settings/
+
+  data/
+    mockCampaigns.ts
+    mockCompetitors.ts
+    strategyTemplates.ts
+    mockEvaluations.ts
+
+  hooks/
+  utils/
+  types/
+  styles/
+
+## Data Management
+
+For this project prototype:
+
+- Use local state management.
+- Use localStorage for persistent demo data.
+- Provide realistic initial sample data.
+- Implement CRUD functionality.
+- Support refreshing the browser without losing locally saved demo data.
+- Use reusable data models and TypeScript interfaces.
+
+Do not add unnecessary backend infrastructure.
+
+Do not use any AI service, model endpoint, API, or SDK.
+
+## PDF Export
+
+Implement document export for:
+- Campaign strategies.
+- Competitor research.
+- Campaign evaluations.
+
+Use a client-side PDF generation library if necessary.
+
+Exported reports should have:
+- SEGMA.AI branding.
+- Document title.
+- Date.
+- Structured sections.
+- Readable typography.
+- Appropriate page margins.
+
+---
+
+# 15. USER EXPERIENCE & ACCESSIBILITY
+
+Ensure the application is easy to understand for both beginners and experienced digital marketers.
+
+Requirements:
+- Clear page titles.
+- Descriptive navigation labels.
+- Consistent button placement.
+- Useful empty states.
+- Helpful form descriptions.
+- Inline validation.
+- Accessible color contrast.
+- Keyboard navigation.
+- Semantic HTML.
+- Appropriate labels for form inputs.
+- Visible focus states.
+- Responsive dialogs and dropdowns.
+
+Do not make the interface unnecessarily complicated.
+
+Prioritize clarity and usability over decorative elements.
+
+---
+
+# 16. CONTENT LANGUAGE
+
+All visible website content must use Bahasa Indonesia.
+
+This includes:
+- Navigation.
+- Headlines.
+- Descriptions.
+- Buttons.
+- Form labels.
+- Tooltips.
+- Notifications.
+- Status labels.
+- Error messages.
+- Dashboard information.
+- Evaluation summaries.
+
+Keep technical terms commonly used in digital marketing where appropriate, such as:
+
+Campaign, Engagement, Reach, Conversion, Brand Awareness, Competitor Research, Content Pillars, ROI, ROAS, CTR, and KPI.
+
+Use natural, professional, and approachable Indonesian.
+
+Avoid awkward literal translations and generic marketing language.
+
+---
+
+# 17. FINAL QUALITY REQUIREMENTS
+
+The final website must meet the following standards:
+
+1. The landing page must look like a premium modern SaaS website.
+2. The original SEGMA.AI logo must be integrated properly.
+3. The four official brand colors must be used consistently.
+4. The design must be minimalist, modern, and iOS-inspired.
+5. The website must be responsive on mobile, tablet, and desktop.
+6. All main navigation links must work.
+7. All primary buttons must perform their intended actions.
+8. All forms must accept input and validate required fields.
+9. Campaign management must support basic CRUD operations.
+10. Strategy templates must produce structured local outputs.
+11. Competitor research must support manual data entry and comparison.
+12. Campaign evaluation must calculate the selected performance metrics correctly.
+13. Dashboard charts must display data.
+14. Data must persist locally using localStorage.
+15. PDF exports must work.
+16. No horizontal overflow on mobile.
+17. Animations must remain smooth and subtle.
+18. No broken links or non-functional buttons.
+19. No AI services, Gemini API, OpenAI API, LLM integrations, or chatbot functionality.
+20. Do not use random placeholder sections in place of the requested features.
+
+## FINAL INSTRUCTION
+
+Build the website as a coherent, fully navigable product experience.
+
+Do not stop after creating the landing page.
+
+Implement both the public-facing website and the internal application dashboard.
+
+Prioritize the actual usability of the platform, consistent design systems, reusable components, and complete user workflows.
+
+Use realistic demonstration data, but clearly distinguish sample data from real data.
+
+Before considering the project complete, test the main workflows on desktop and mobile, fix layout issues, validate calculations, and ensure every interactive component works.
+
+The final result should feel like a real, polished SaaS product ready for a product demonstration under the SEGMA.AI brand.

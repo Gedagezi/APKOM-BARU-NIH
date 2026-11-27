@@ -1,0 +1,6 @@
+{
+  "name": "SEGMA.AI — Workspace Perencanaan & Manajemen Campaign Digital",
+  "description": "Platform terpadu untuk merancang strategi, mengelola eksekusi, menganalisis kompetitor, dan mengevaluasi performa campaign digital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
